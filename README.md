@@ -1,4 +1,10 @@
-<div align="right"><details><summary><picture><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/zu.svg" width="94%" align="top" alt="Leandro. Klick klappt die Notch mit den Projekten auf."></picture></summary>
-<a href="https://github.com/l1onm4n/aufschwung"><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/1-aufschwung.svg" width="94%" align="top" alt="Sieben Figuren hängen an einer Stange und turnen den Namen LEANDRO. aufschwung: Calisthenics-App mit 195 Übungen."></a><a href="https://github.com/l1onm4n/notch"><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/2-notch.svg" width="94%" align="top" alt="notch: Das hier in echt, für Linux und Windows. In Rust."></a><a href="https://github.com/l1onm4n/kuehlschrank"><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/3-kuehlschrank.svg" width="94%" align="top" alt="kuehlschrank: zeigt, was bald gegessen werden muss und was für jemanden reserviert ist."></a><a href="https://github.com/l1onm4n/rustify-monostar"><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/4-rustify-monostar.svg" width="94%" align="top" alt="rustify-monostar: Schnee und Sterne im Musikplayer Rustify."></a><a href="https://github.com/l1onm4n/passwort-checker"><img src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/5-passwort-checker.svg" width="94%" align="top" alt="passwort-checker: prüft, ob ein Passwort geleakt ist. Raus gehen nur fünf Zeichen vom Hash."></a>
-<p align="center"><br><sub>Den Player Rustify hat <a href="https://github.com/Davidonchik/rustify">Davidonchik</a> gebaut, von mir ist der Himmel.</sub></p>
-</details></div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/dunkel.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/l1onm4n/l1onm4n/main/hell.svg" alt="Name: Leandro. Ort: Bremen. Geburtsdatum, Telefon und Passwort sind geschwärzt: nicht nötig.">
+</picture>
+
+Ich entwickle Software mit Python, Rust und JavaScript und arbeite mich in Cybersecurity ein.
+
+Mich interessiert, wie Programme mit Daten umgehen: was gespeichert wird, was das Gerät verlässt und was davon gar nicht nötig wäre. So baue ich auch selbst, mit wenigen Abhängigkeiten und möglichst ohne Daten aus der Hand zu geben.
+
+Fehler und Sicherheitslücken in meinen Repos gern melden. Lücken bitte vertraulich über „Report a vulnerability“ im Tab „Security“, alles andere als Issue.
